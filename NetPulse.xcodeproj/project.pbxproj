@@ -16,35 +16,36 @@
 		C00000010000000000000007 /* WifiProModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000007 /* WifiProModels.swift */; };
 		C00000010000000000000008 /* AnalyticsParserService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000008 /* AnalyticsParserService.swift */; };
 		C00000010000000000000009 /* BarometerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000009 /* BarometerService.swift */; };
-		C0000001000000000000000A /* HardwareDiagnosticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000A /* HardwareDiagnosticsService.swift */; };
-		C0000001000000000000000B /* LanScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000B /* LanScannerService.swift */; };
-		C0000001000000000000000C /* NetworkMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000C /* NetworkMonitorService.swift */; };
-		C0000001000000000000000D /* PingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000D /* PingService.swift */; };
-		C0000001000000000000000E /* SpeedTestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000E /* SpeedTestService.swift */; };
-		C0000001000000000000000F /* ThermalMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000F /* ThermalMonitorService.swift */; };
-		C00000010000000000000010 /* BatterySealViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000010 /* BatterySealViewModel.swift */; };
-		C00000010000000000000011 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000011 /* DashboardViewModel.swift */; };
-		C00000010000000000000012 /* DiagnosticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000012 /* DiagnosticsViewModel.swift */; };
-		C00000010000000000000013 /* WifiProViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000013 /* WifiProViewModel.swift */; };
-		C00000010000000000000014 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000014 /* ContentView.swift */; };
-		C00000010000000000000015 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000015 /* MainTabView.swift */; };
-		C00000010000000000000016 /* BatterySealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000016 /* BatterySealView.swift */; };
-		C00000010000000000000017 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000017 /* GlassCard.swift */; };
-		C00000010000000000000018 /* JitterAlertBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000018 /* JitterAlertBanner.swift */; };
-		C00000010000000000000019 /* MetricsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000019 /* MetricsGridView.swift */; };
-		C0000001000000000000001A /* NeonPingGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001A /* NeonPingGaugeView.swift */; };
-		C0000001000000000000001B /* ServerPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001B /* ServerPickerSheet.swift */; };
-		C0000001000000000000001C /* StabilityChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001C /* StabilityChartView.swift */; };
-		C0000001000000000000001D /* TabHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001D /* TabHeaderView.swift */; };
-		C0000001000000000000001E /* TopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001E /* TopBarView.swift */; };
-		C0000001000000000000001F /* AudioMicTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001F /* AudioMicTestView.swift */; };
-		C00000010000000000000020 /* CameraFlashTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000020 /* CameraFlashTestView.swift */; };
-		C00000010000000000000021 /* DeadPixelTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000021 /* DeadPixelTestView.swift */; };
-		C00000010000000000000022 /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000022 /* DiagnosticsView.swift */; };
-		C00000010000000000000023 /* GyroCompassTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000023 /* GyroCompassTestView.swift */; };
-		C00000010000000000000024 /* TouchGridTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000024 /* TouchGridTestView.swift */; };
-		C00000010000000000000025 /* SafariSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000025 /* SafariSheetView.swift */; };
-		C00000010000000000000026 /* WifiProView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000026 /* WifiProView.swift */; };
+		C0000001000000000000000A /* DoHProfileService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000A /* DoHProfileService.swift */; };
+		C0000001000000000000000B /* HardwareDiagnosticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000B /* HardwareDiagnosticsService.swift */; };
+		C0000001000000000000000C /* LanScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000C /* LanScannerService.swift */; };
+		C0000001000000000000000D /* NetworkMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000D /* NetworkMonitorService.swift */; };
+		C0000001000000000000000E /* PingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000E /* PingService.swift */; };
+		C0000001000000000000000F /* SpeedTestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000000F /* SpeedTestService.swift */; };
+		C00000010000000000000010 /* ThermalMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000010 /* ThermalMonitorService.swift */; };
+		C00000010000000000000011 /* BatterySealViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000011 /* BatterySealViewModel.swift */; };
+		C00000010000000000000012 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000012 /* DashboardViewModel.swift */; };
+		C00000010000000000000013 /* DiagnosticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000013 /* DiagnosticsViewModel.swift */; };
+		C00000010000000000000014 /* WifiProViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000014 /* WifiProViewModel.swift */; };
+		C00000010000000000000015 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000015 /* ContentView.swift */; };
+		C00000010000000000000016 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000016 /* MainTabView.swift */; };
+		C00000010000000000000017 /* BatterySealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000017 /* BatterySealView.swift */; };
+		C00000010000000000000018 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000018 /* GlassCard.swift */; };
+		C00000010000000000000019 /* JitterAlertBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000019 /* JitterAlertBanner.swift */; };
+		C0000001000000000000001A /* MetricsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001A /* MetricsGridView.swift */; };
+		C0000001000000000000001B /* NeonPingGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001B /* NeonPingGaugeView.swift */; };
+		C0000001000000000000001C /* ServerPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001C /* ServerPickerSheet.swift */; };
+		C0000001000000000000001D /* StabilityChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001D /* StabilityChartView.swift */; };
+		C0000001000000000000001E /* TabHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001E /* TabHeaderView.swift */; };
+		C0000001000000000000001F /* TopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000001000000000000001F /* TopBarView.swift */; };
+		C00000010000000000000020 /* AudioMicTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000020 /* AudioMicTestView.swift */; };
+		C00000010000000000000021 /* CameraFlashTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000021 /* CameraFlashTestView.swift */; };
+		C00000010000000000000022 /* DeadPixelTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000022 /* DeadPixelTestView.swift */; };
+		C00000010000000000000023 /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000023 /* DiagnosticsView.swift */; };
+		C00000010000000000000024 /* GyroCompassTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000024 /* GyroCompassTestView.swift */; };
+		C00000010000000000000025 /* TouchGridTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000025 /* TouchGridTestView.swift */; };
+		C00000010000000000000026 /* SafariSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000026 /* SafariSheetView.swift */; };
+		C00000010000000000000027 /* WifiProView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000010000000000000027 /* WifiProView.swift */; };
 		C00000010000000000009001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000010000000000009001 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -59,35 +60,36 @@
 		B00000010000000000000007 /* WifiProModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProModels.swift; sourceTree = "<group>"; };
 		B00000010000000000000008 /* AnalyticsParserService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsParserService.swift; sourceTree = "<group>"; };
 		B00000010000000000000009 /* BarometerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarometerService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000A /* HardwareDiagnosticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwareDiagnosticsService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000B /* LanScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanScannerService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000C /* NetworkMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitorService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000D /* PingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000E /* SpeedTestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTestService.swift; sourceTree = "<group>"; };
-		B0000001000000000000000F /* ThermalMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThermalMonitorService.swift; sourceTree = "<group>"; };
-		B00000010000000000000010 /* BatterySealViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySealViewModel.swift; sourceTree = "<group>"; };
-		B00000010000000000000011 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
-		B00000010000000000000012 /* DiagnosticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsViewModel.swift; sourceTree = "<group>"; };
-		B00000010000000000000013 /* WifiProViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProViewModel.swift; sourceTree = "<group>"; };
-		B00000010000000000000014 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		B00000010000000000000015 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		B00000010000000000000016 /* BatterySealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySealView.swift; sourceTree = "<group>"; };
-		B00000010000000000000017 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
-		B00000010000000000000018 /* JitterAlertBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JitterAlertBanner.swift; sourceTree = "<group>"; };
-		B00000010000000000000019 /* MetricsGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricsGridView.swift; sourceTree = "<group>"; };
-		B0000001000000000000001A /* NeonPingGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonPingGaugeView.swift; sourceTree = "<group>"; };
-		B0000001000000000000001B /* ServerPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPickerSheet.swift; sourceTree = "<group>"; };
-		B0000001000000000000001C /* StabilityChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StabilityChartView.swift; sourceTree = "<group>"; };
-		B0000001000000000000001D /* TabHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabHeaderView.swift; sourceTree = "<group>"; };
-		B0000001000000000000001E /* TopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBarView.swift; sourceTree = "<group>"; };
-		B0000001000000000000001F /* AudioMicTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMicTestView.swift; sourceTree = "<group>"; };
-		B00000010000000000000020 /* CameraFlashTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFlashTestView.swift; sourceTree = "<group>"; };
-		B00000010000000000000021 /* DeadPixelTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadPixelTestView.swift; sourceTree = "<group>"; };
-		B00000010000000000000022 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsView.swift; sourceTree = "<group>"; };
-		B00000010000000000000023 /* GyroCompassTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyroCompassTestView.swift; sourceTree = "<group>"; };
-		B00000010000000000000024 /* TouchGridTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchGridTestView.swift; sourceTree = "<group>"; };
-		B00000010000000000000025 /* SafariSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariSheetView.swift; sourceTree = "<group>"; };
-		B00000010000000000000026 /* WifiProView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProView.swift; sourceTree = "<group>"; };
+		B0000001000000000000000A /* DoHProfileService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoHProfileService.swift; sourceTree = "<group>"; };
+		B0000001000000000000000B /* HardwareDiagnosticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwareDiagnosticsService.swift; sourceTree = "<group>"; };
+		B0000001000000000000000C /* LanScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanScannerService.swift; sourceTree = "<group>"; };
+		B0000001000000000000000D /* NetworkMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitorService.swift; sourceTree = "<group>"; };
+		B0000001000000000000000E /* PingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingService.swift; sourceTree = "<group>"; };
+		B0000001000000000000000F /* SpeedTestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTestService.swift; sourceTree = "<group>"; };
+		B00000010000000000000010 /* ThermalMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThermalMonitorService.swift; sourceTree = "<group>"; };
+		B00000010000000000000011 /* BatterySealViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySealViewModel.swift; sourceTree = "<group>"; };
+		B00000010000000000000012 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		B00000010000000000000013 /* DiagnosticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsViewModel.swift; sourceTree = "<group>"; };
+		B00000010000000000000014 /* WifiProViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProViewModel.swift; sourceTree = "<group>"; };
+		B00000010000000000000015 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00000010000000000000016 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		B00000010000000000000017 /* BatterySealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySealView.swift; sourceTree = "<group>"; };
+		B00000010000000000000018 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		B00000010000000000000019 /* JitterAlertBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JitterAlertBanner.swift; sourceTree = "<group>"; };
+		B0000001000000000000001A /* MetricsGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricsGridView.swift; sourceTree = "<group>"; };
+		B0000001000000000000001B /* NeonPingGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeonPingGaugeView.swift; sourceTree = "<group>"; };
+		B0000001000000000000001C /* ServerPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPickerSheet.swift; sourceTree = "<group>"; };
+		B0000001000000000000001D /* StabilityChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StabilityChartView.swift; sourceTree = "<group>"; };
+		B0000001000000000000001E /* TabHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabHeaderView.swift; sourceTree = "<group>"; };
+		B0000001000000000000001F /* TopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopBarView.swift; sourceTree = "<group>"; };
+		B00000010000000000000020 /* AudioMicTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMicTestView.swift; sourceTree = "<group>"; };
+		B00000010000000000000021 /* CameraFlashTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFlashTestView.swift; sourceTree = "<group>"; };
+		B00000010000000000000022 /* DeadPixelTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadPixelTestView.swift; sourceTree = "<group>"; };
+		B00000010000000000000023 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsView.swift; sourceTree = "<group>"; };
+		B00000010000000000000024 /* GyroCompassTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyroCompassTestView.swift; sourceTree = "<group>"; };
+		B00000010000000000000025 /* TouchGridTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchGridTestView.swift; sourceTree = "<group>"; };
+		B00000010000000000000026 /* SafariSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariSheetView.swift; sourceTree = "<group>"; };
+		B00000010000000000000027 /* WifiProView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WifiProView.swift; sourceTree = "<group>"; };
 		B00000010000000000009001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B00000010000000000009002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -143,12 +145,13 @@
 			children = (
 				B00000010000000000000008 /* AnalyticsParserService.swift */,
 				B00000010000000000000009 /* BarometerService.swift */,
-				B0000001000000000000000A /* HardwareDiagnosticsService.swift */,
-				B0000001000000000000000B /* LanScannerService.swift */,
-				B0000001000000000000000C /* NetworkMonitorService.swift */,
-				B0000001000000000000000D /* PingService.swift */,
-				B0000001000000000000000E /* SpeedTestService.swift */,
-				B0000001000000000000000F /* ThermalMonitorService.swift */,
+				B0000001000000000000000A /* DoHProfileService.swift */,
+				B0000001000000000000000B /* HardwareDiagnosticsService.swift */,
+				B0000001000000000000000C /* LanScannerService.swift */,
+				B0000001000000000000000D /* NetworkMonitorService.swift */,
+				B0000001000000000000000E /* PingService.swift */,
+				B0000001000000000000000F /* SpeedTestService.swift */,
+				B00000010000000000000010 /* ThermalMonitorService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -156,10 +159,10 @@
 		A00000020000000000000005 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
-				B00000010000000000000010 /* BatterySealViewModel.swift */,
-				B00000010000000000000011 /* DashboardViewModel.swift */,
-				B00000010000000000000012 /* DiagnosticsViewModel.swift */,
-				B00000010000000000000013 /* WifiProViewModel.swift */,
+				B00000010000000000000011 /* BatterySealViewModel.swift */,
+				B00000010000000000000012 /* DashboardViewModel.swift */,
+				B00000010000000000000013 /* DiagnosticsViewModel.swift */,
+				B00000010000000000000014 /* WifiProViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -167,8 +170,8 @@
 		A00000020000000000000006 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				B00000010000000000000014 /* ContentView.swift */,
-				B00000010000000000000015 /* MainTabView.swift */,
+				B00000010000000000000015 /* ContentView.swift */,
+				B00000010000000000000016 /* MainTabView.swift */,
 				A00000020000000000000007 /* Components */,
 				A00000020000000000000009 /* WifiPro */,
 				A0000002000000000000000A /* BatterySeal */,
@@ -180,14 +183,14 @@
 		A00000020000000000000007 /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				B00000010000000000000017 /* GlassCard.swift */,
-				B00000010000000000000018 /* JitterAlertBanner.swift */,
-				B00000010000000000000019 /* MetricsGridView.swift */,
-				B0000001000000000000001A /* NeonPingGaugeView.swift */,
-				B0000001000000000000001B /* ServerPickerSheet.swift */,
-				B0000001000000000000001C /* StabilityChartView.swift */,
-				B0000001000000000000001D /* TabHeaderView.swift */,
-				B0000001000000000000001E /* TopBarView.swift */,
+				B00000010000000000000018 /* GlassCard.swift */,
+				B00000010000000000000019 /* JitterAlertBanner.swift */,
+				B0000001000000000000001A /* MetricsGridView.swift */,
+				B0000001000000000000001B /* NeonPingGaugeView.swift */,
+				B0000001000000000000001C /* ServerPickerSheet.swift */,
+				B0000001000000000000001D /* StabilityChartView.swift */,
+				B0000001000000000000001E /* TabHeaderView.swift */,
+				B0000001000000000000001F /* TopBarView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -195,8 +198,8 @@
 		A00000020000000000000009 /* WifiPro */ = {
 			isa = PBXGroup;
 			children = (
-				B00000010000000000000025 /* SafariSheetView.swift */,
-				B00000010000000000000026 /* WifiProView.swift */,
+				B00000010000000000000026 /* SafariSheetView.swift */,
+				B00000010000000000000027 /* WifiProView.swift */,
 			);
 			path = WifiPro;
 			sourceTree = "<group>";
@@ -204,7 +207,7 @@
 		A0000002000000000000000A /* BatterySeal */ = {
 			isa = PBXGroup;
 			children = (
-				B00000010000000000000016 /* BatterySealView.swift */,
+				B00000010000000000000017 /* BatterySealView.swift */,
 			);
 			path = BatterySeal;
 			sourceTree = "<group>";
@@ -212,12 +215,12 @@
 		A0000002000000000000000B /* Diagnostics */ = {
 			isa = PBXGroup;
 			children = (
-				B0000001000000000000001F /* AudioMicTestView.swift */,
-				B00000010000000000000020 /* CameraFlashTestView.swift */,
-				B00000010000000000000021 /* DeadPixelTestView.swift */,
-				B00000010000000000000022 /* DiagnosticsView.swift */,
-				B00000010000000000000023 /* GyroCompassTestView.swift */,
-				B00000010000000000000024 /* TouchGridTestView.swift */,
+				B00000010000000000000020 /* AudioMicTestView.swift */,
+				B00000010000000000000021 /* CameraFlashTestView.swift */,
+				B00000010000000000000022 /* DeadPixelTestView.swift */,
+				B00000010000000000000023 /* DiagnosticsView.swift */,
+				B00000010000000000000024 /* GyroCompassTestView.swift */,
+				B00000010000000000000025 /* TouchGridTestView.swift */,
 			);
 			path = Diagnostics;
 			sourceTree = "<group>";
@@ -309,35 +312,36 @@
 				C00000010000000000000007 /* WifiProModels.swift in Sources */,
 				C00000010000000000000008 /* AnalyticsParserService.swift in Sources */,
 				C00000010000000000000009 /* BarometerService.swift in Sources */,
-				C0000001000000000000000A /* HardwareDiagnosticsService.swift in Sources */,
-				C0000001000000000000000B /* LanScannerService.swift in Sources */,
-				C0000001000000000000000C /* NetworkMonitorService.swift in Sources */,
-				C0000001000000000000000D /* PingService.swift in Sources */,
-				C0000001000000000000000E /* SpeedTestService.swift in Sources */,
-				C0000001000000000000000F /* ThermalMonitorService.swift in Sources */,
-				C00000010000000000000010 /* BatterySealViewModel.swift in Sources */,
-				C00000010000000000000011 /* DashboardViewModel.swift in Sources */,
-				C00000010000000000000012 /* DiagnosticsViewModel.swift in Sources */,
-				C00000010000000000000013 /* WifiProViewModel.swift in Sources */,
-				C00000010000000000000014 /* ContentView.swift in Sources */,
-				C00000010000000000000015 /* MainTabView.swift in Sources */,
-				C00000010000000000000016 /* BatterySealView.swift in Sources */,
-				C00000010000000000000017 /* GlassCard.swift in Sources */,
-				C00000010000000000000018 /* JitterAlertBanner.swift in Sources */,
-				C00000010000000000000019 /* MetricsGridView.swift in Sources */,
-				C0000001000000000000001A /* NeonPingGaugeView.swift in Sources */,
-				C0000001000000000000001B /* ServerPickerSheet.swift in Sources */,
-				C0000001000000000000001C /* StabilityChartView.swift in Sources */,
-				C0000001000000000000001D /* TabHeaderView.swift in Sources */,
-				C0000001000000000000001E /* TopBarView.swift in Sources */,
-				C0000001000000000000001F /* AudioMicTestView.swift in Sources */,
-				C00000010000000000000020 /* CameraFlashTestView.swift in Sources */,
-				C00000010000000000000021 /* DeadPixelTestView.swift in Sources */,
-				C00000010000000000000022 /* DiagnosticsView.swift in Sources */,
-				C00000010000000000000023 /* GyroCompassTestView.swift in Sources */,
-				C00000010000000000000024 /* TouchGridTestView.swift in Sources */,
-				C00000010000000000000025 /* SafariSheetView.swift in Sources */,
-				C00000010000000000000026 /* WifiProView.swift in Sources */,
+				C0000001000000000000000A /* DoHProfileService.swift in Sources */,
+				C0000001000000000000000B /* HardwareDiagnosticsService.swift in Sources */,
+				C0000001000000000000000C /* LanScannerService.swift in Sources */,
+				C0000001000000000000000D /* NetworkMonitorService.swift in Sources */,
+				C0000001000000000000000E /* PingService.swift in Sources */,
+				C0000001000000000000000F /* SpeedTestService.swift in Sources */,
+				C00000010000000000000010 /* ThermalMonitorService.swift in Sources */,
+				C00000010000000000000011 /* BatterySealViewModel.swift in Sources */,
+				C00000010000000000000012 /* DashboardViewModel.swift in Sources */,
+				C00000010000000000000013 /* DiagnosticsViewModel.swift in Sources */,
+				C00000010000000000000014 /* WifiProViewModel.swift in Sources */,
+				C00000010000000000000015 /* ContentView.swift in Sources */,
+				C00000010000000000000016 /* MainTabView.swift in Sources */,
+				C00000010000000000000017 /* BatterySealView.swift in Sources */,
+				C00000010000000000000018 /* GlassCard.swift in Sources */,
+				C00000010000000000000019 /* JitterAlertBanner.swift in Sources */,
+				C0000001000000000000001A /* MetricsGridView.swift in Sources */,
+				C0000001000000000000001B /* NeonPingGaugeView.swift in Sources */,
+				C0000001000000000000001C /* ServerPickerSheet.swift in Sources */,
+				C0000001000000000000001D /* StabilityChartView.swift in Sources */,
+				C0000001000000000000001E /* TabHeaderView.swift in Sources */,
+				C0000001000000000000001F /* TopBarView.swift in Sources */,
+				C00000010000000000000020 /* AudioMicTestView.swift in Sources */,
+				C00000010000000000000021 /* CameraFlashTestView.swift in Sources */,
+				C00000010000000000000022 /* DeadPixelTestView.swift in Sources */,
+				C00000010000000000000023 /* DiagnosticsView.swift in Sources */,
+				C00000010000000000000024 /* GyroCompassTestView.swift in Sources */,
+				C00000010000000000000025 /* TouchGridTestView.swift in Sources */,
+				C00000010000000000000026 /* SafariSheetView.swift in Sources */,
+				C00000010000000000000027 /* WifiProView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

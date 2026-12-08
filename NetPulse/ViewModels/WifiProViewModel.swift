@@ -27,9 +27,16 @@ final class WifiProViewModel: ObservableObject {
     @Published var activeRouterURL: URL?
     @Published var showSafariSheet: Bool = false
 
+    // MARK: - Encrypted DNS (DoH) Generator
+    @Published var selectedDoHPreset: DoHPreset = .cloudflare
+    @Published var generatedProfileURL: URL?
+    @Published var showShareSheet: Bool = false
+    @Published var dohErrorMessage: String?
+
     private let speedService = SpeedTestService()
     private let publicIPService = PublicIPService()
     private let lanService = LanScannerService()
+    private let dohService = DoHProfileService()
     private var speedTask: Task<Void, Never>?
 
     var isTestingSpeed: Bool {
@@ -149,5 +156,16 @@ final class WifiProViewModel: ObservableObject {
     func openInExternalSafari(_ rawAddress: String) {
         guard let url = normalizedRouterURL(from: rawAddress) else { return }
         UIApplication.shared.open(url)
+    }
+
+    func generateAndShareDoHProfile() {
+        dohErrorMessage = nil
+        do {
+            let url = try dohService.generateMobileConfigFile(for: selectedDoHPreset)
+            generatedProfileURL = url
+            showShareSheet = true
+        } catch {
+            dohErrorMessage = error.localizedDescription
+        }
     }
 }

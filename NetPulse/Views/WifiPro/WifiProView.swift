@@ -354,6 +354,103 @@ struct WifiProView: View {
                             }
                         }
                     }
+
+                    // 5. Encrypted DNS (DoH) .mobileconfig Generator Card
+                    GlassCard(accent: NeonTheme.cyan, cornerRadius: 22, padding: 16) {
+                        VStack(alignment: .leading, spacing: 12) {
+                            HStack(spacing: 8) {
+                                Image(systemName: "lock.shield.fill")
+                                    .foregroundColor(NeonTheme.cyan)
+                                Text(strings.dohGeneratorTitle)
+                                    .font(.subheadline.weight(.bold))
+                                    .foregroundColor(.white)
+                            }
+
+                            Text(strings.dohGeneratorSubtitle)
+                                .font(.caption2)
+                                .foregroundColor(.white.opacity(0.72))
+
+                            VStack(spacing: 8) {
+                                ForEach(DoHPreset.allCases) { preset in
+                                    let isSelected = viewModel.selectedDoHPreset == preset
+                                    Button {
+                                        viewModel.selectedDoHPreset = preset
+                                    } label: {
+                                        HStack(spacing: 10) {
+                                            Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                                                .foregroundColor(isSelected ? NeonTheme.emerald : .white.opacity(0.45))
+
+                                            VStack(alignment: .leading, spacing: 2) {
+                                                Text(settings.language == .arabic ? preset.titleAR : preset.titleEN)
+                                                    .font(.caption.weight(.bold))
+                                                    .foregroundColor(.white)
+                                                Text(settings.language == .arabic ? preset.subtitleAR : preset.subtitleEN)
+                                                    .font(.caption2)
+                                                    .foregroundColor(.white.opacity(0.65))
+                                            }
+                                            Spacer()
+                                            Text("DoH")
+                                                .font(.caption2.weight(.bold))
+                                                .foregroundColor(isSelected ? NeonTheme.emerald : NeonTheme.cyan)
+                                                .padding(.horizontal, 8)
+                                                .padding(.vertical, 3)
+                                                .background(Capsule().fill(Color.white.opacity(0.08)))
+                                        }
+                                        .padding(10)
+                                        .background(
+                                            RoundedRectangle(cornerRadius: 12, style: .continuous)
+                                                .fill(isSelected ? NeonTheme.cyan.opacity(0.12) : Color.white.opacity(0.04))
+                                                .overlay(
+                                                    RoundedRectangle(cornerRadius: 12, style: .continuous)
+                                                        .stroke(isSelected ? NeonTheme.cyan.opacity(0.55) : Color.clear, lineWidth: 1)
+                                                )
+                                        )
+                                    }
+                                    .buttonStyle(.plain)
+                                }
+                            }
+
+                            Button {
+                                viewModel.generateAndShareDoHProfile()
+                            } label: {
+                                HStack(spacing: 8) {
+                                    Image(systemName: "square.and.arrow.up")
+                                    Text(strings.exportMobileConfigButton)
+                                        .font(.caption.weight(.bold))
+                                }
+                                .foregroundColor(NeonTheme.backgroundTop)
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 12)
+                                .background(
+                                    RoundedRectangle(cornerRadius: 14, style: .continuous)
+                                        .fill(LinearGradient(
+                                            colors: [NeonTheme.cyan, NeonTheme.violet],
+                                            startPoint: .leading,
+                                            endPoint: .trailing
+                                        ))
+                                )
+                            }
+                            .buttonStyle(.plain)
+
+                            if let dohErr = viewModel.dohErrorMessage {
+                                Text(dohErr)
+                                    .font(.caption2)
+                                    .foregroundColor(NeonTheme.crimson)
+                            }
+
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(strings.dohInstallStepsTitle)
+                                    .font(.caption.weight(.bold))
+                                    .foregroundColor(NeonTheme.cyan)
+                                Text(strings.dohInstallStepsBody)
+                                    .font(.caption2)
+                                    .foregroundColor(.white.opacity(0.75))
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                            .padding(10)
+                            .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.05)))
+                        }
+                    }
                 }
                 .padding(.horizontal, 16)
                 .padding(.top, 10)
@@ -364,6 +461,11 @@ struct WifiProView: View {
             if let url = viewModel.activeRouterURL {
                 SafariSheetView(url: url)
                     .ignoresSafeArea()
+            }
+        }
+        .sheet(isPresented: $viewModel.showShareSheet) {
+            if let url = viewModel.generatedProfileURL {
+                ShareSheetView(activityItems: [url])
             }
         }
         .task {

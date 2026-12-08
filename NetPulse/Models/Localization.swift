@@ -127,6 +127,21 @@ struct AppStrings {
     var openInAppBrowser: String { t("فتح هنا", "Open Here") }
     var openInSafari: String { t("فتح في Safari", "Safari") }
 
+    var dohGeneratorTitle: String { t("مولّد DNS مشفّر (DoH)", "Encrypted DNS (DoH) Generator") }
+    var dohGeneratorSubtitle: String {
+        t("إنشاء ملف .mobileconfig لتشفير الـ DNS وحماية الاتصال على مستوى النظام.", "Generate a .mobileconfig profile for system-wide encrypted DNS.")
+    }
+    var exportMobileConfigButton: String {
+        t("توليد وتصدير ملف .mobileconfig", "Generate & Export .mobileconfig")
+    }
+    var dohInstallStepsTitle: String { t("خطوات التثبيت على الآيفون:", "How to install on iPhone:") }
+    var dohInstallStepsBody: String {
+        t(
+            "احفظ الملف في «الملفات» ثم افتحه (أو افتح الإعدادات ← عام ← VPN وإدارة الجهاز ← اختر ملف تعريف NetPulse ← تثبيت).",
+            "Save to Files & tap it, then open Settings → General → VPN & Device Management → NetPulse Profile → Install."
+        )
+    }
+
     // MARK: - Tab 3 (Battery & Seal)
     var batterySealTitle: String { t("البطارية وكشف الفتح", "Battery & Seal") }
     var deviceInfoTitle: String { t("معلومات الجهاز السريعة", "Device Specs") }
