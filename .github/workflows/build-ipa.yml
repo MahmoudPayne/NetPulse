@@ -1,0 +1,61 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select latest Xcode
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: Build NetPulse (Unsigned iOS Release)
+        run: |
+          xcodebuild \
+            -project NetPulse.xcodeproj \
+            -scheme NetPulse \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package Unsigned .ipa
+        run: |
+          APP_PATH="build/Build/Products/Release-iphoneos/NetPulse.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "Error: NetPulse.app not found at $APP_PATH"
+            exit 1
+          fi
+
+          rm -rf ipa_staging output
+          mkdir -p ipa_staging/Payload output
+          cp -R "$APP_PATH" ipa_staging/Payload/
+          # Remove any stale signature folder if present
+          rm -rf ipa_staging/Payload/NetPulse.app/_CodeSignature
+
+          cd ipa_staging
+          zip -qry ../output/NetPulse-unsigned.ipa Payload
+          cd ..
+          ls -lh output/NetPulse-unsigned.ipa
+
+      - name: Upload Unsigned IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NetPulse-unsigned-ipa
+          path: output/NetPulse-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30

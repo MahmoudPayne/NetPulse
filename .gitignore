@@ -1,0 +1,11 @@
+# Xcode & Build Artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xcuserstate
+.DS_Store
+ipa_staging/
+output/
