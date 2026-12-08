@@ -5,12 +5,6 @@ import Combine
 @MainActor
 final class DashboardViewModel: ObservableObject {
     // MARK: - Persisted Preferences
-    @Published var language: AppLanguage {
-        didSet {
-            UserDefaults.standard.set(language.rawValue, forKey: Keys.language)
-        }
-    }
-
     @Published var selectedServer: ServerNode {
         didSet {
             UserDefaults.standard.set(selectedServer.id, forKey: Keys.serverId)
@@ -42,24 +36,15 @@ final class DashboardViewModel: ObservableObject {
     let thermalMonitor = ThermalMonitorService()
     private let pingService = PingService()
 
-    private var cancellables = Set<AnyCancellable>()
     private var monitorTask: Task<Void, Never>?
     private var sampleCounter: Int = 0
 
     private enum Keys {
-        static let language = "netpulse.language"
         static let serverId = "netpulse.serverId"
         static let pingProtocol = "netpulse.protocol"
     }
 
     init() {
-        if let savedLang = UserDefaults.standard.string(forKey: Keys.language),
-           let lang = AppLanguage(rawValue: savedLang) {
-            self.language = lang
-        } else {
-            self.language = .arabic
-        }
-
         let savedServerId = UserDefaults.standard.string(forKey: Keys.serverId)
         self.selectedServer = ServerNode.presets.first(where: { $0.id == savedServerId }) ?? ServerNode.presets[0]
 
@@ -92,10 +77,6 @@ final class DashboardViewModel: ObservableObject {
     }
 
     // MARK: - Computed Metrics
-    var strings: AppStrings {
-        AppStrings(language: language)
-    }
-
     private var validLatencies: [Double] {
         readings.compactMap(\.latencyMs)
     }
@@ -109,11 +90,6 @@ final class DashboardViewModel: ObservableObject {
         return validLatencies.reduce(0, +) / Double(validLatencies.count)
     }
 
-    var maxPingMs: Double? {
-        validLatencies.max()
-    }
-
-    /// Mean consecutive variation (jitter) in ms across successful samples.
     var jitterMs: Double? {
         guard !readings.isEmpty else { return nil }
         guard validLatencies.count >= 2 else { return 0.0 }
@@ -128,7 +104,6 @@ final class DashboardViewModel: ObservableObject {
         (jitterMs ?? 0.0) > jitterAlertThresholdMs
     }
 
-    /// Stability percentage derived from delivery ratio and jitter consistency.
     var stabilityPercent: Int? {
         guard !readings.isEmpty else { return nil }
         let successRatio = Double(validLatencies.count) / Double(readings.count)
@@ -139,7 +114,6 @@ final class DashboardViewModel: ObservableObject {
         return Int(finalScore.rounded())
     }
 
-    /// Overall connection quality score (%) for the live chart footer.
     var chartScorePercent: Int? {
         guard let avg = avgPingMs, let stability = stabilityPercent else {
             return readings.isEmpty ? nil : 0
@@ -150,12 +124,6 @@ final class DashboardViewModel: ObservableObject {
     }
 
     // MARK: - Actions
-    func toggleLanguage() {
-        withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
-            language = language.next
-        }
-    }
-
     func selectServer(_ server: ServerNode) {
         guard server.id != selectedServer.id else { return }
         selectedServer = server
@@ -228,7 +196,6 @@ final class DashboardViewModel: ObservableObject {
         let proto = selectedProtocol
         let measuredMs = await pingService.measure(server: targetServer, method: proto)
 
-        // Ignore stale measurement if user switched servers while in flight.
         guard targetServer.id == selectedServer.id && proto == selectedProtocol else {
             return
         }

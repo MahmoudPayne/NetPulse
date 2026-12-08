@@ -1,15 +1,15 @@
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject var settings: AppSettings
     @StateObject private var viewModel = DashboardViewModel()
     @State private var showServerSheet = false
     @State private var didInitialProbe = false
 
     var body: some View {
-        let strings = viewModel.strings
+        let strings = settings.strings
 
         ZStack {
-            // Deep Dark Background + Subtle Neon Ambient Glows
             LinearGradient(
                 colors: [NeonTheme.backgroundTop, NeonTheme.backgroundBottom],
                 startPoint: .topLeading,
@@ -33,16 +33,14 @@ struct ContentView: View {
 
             ScrollView(showsIndicators: false) {
                 VStack(spacing: 14) {
-                    // 1. Top Bar (Connection Type, App Name, AR/EN Toggle)
                     TopBarView(
                         connectionType: viewModel.connectionType,
                         isConnected: viewModel.isNetworkAvailable,
-                        language: viewModel.language,
+                        language: settings.language,
                         strings: strings,
-                        onToggleLanguage: { viewModel.toggleLanguage() }
+                        onToggleLanguage: { settings.toggleLanguage() }
                     )
 
-                    // 2. Automatic Alert Banner when Jitter > 30ms or Offline
                     if !viewModel.isNetworkAvailable || viewModel.isHighJitter {
                         JitterAlertBanner(
                             jitterMs: viewModel.jitterMs ?? 0,
@@ -51,7 +49,6 @@ struct ContentView: View {
                         )
                     }
 
-                    // 3. Center Big Neon Circular Ping Gauge + Live Toggle
                     NeonPingGaugeView(
                         currentPingMs: viewModel.currentPingMs,
                         lastPingFailed: viewModel.lastPingFailed,
@@ -61,19 +58,17 @@ struct ContentView: View {
                         onToggleMonitoring: { viewModel.toggleMonitoring() }
                     )
 
-                    // 4. 4 Cards Grid: Stability %, Jitter ms, Thermal State, Selected Server
                     MetricsGridView(
                         stabilityPercent: viewModel.stabilityPercent,
                         jitterMs: viewModel.jitterMs,
                         isHighJitter: viewModel.isHighJitter,
                         thermalLevel: viewModel.thermalLevel,
                         selectedServer: viewModel.selectedServer,
-                        language: viewModel.language,
+                        language: settings.language,
                         strings: strings,
                         onTapServer: { showServerSheet = true }
                     )
 
-                    // 5. Live Connection Stability Wave Chart (Last 30 readings + Min/Avg/Score + Instant Ping)
                     StabilityChartView(
                         readings: viewModel.readings,
                         minPingMs: viewModel.minPingMs,
@@ -91,10 +86,9 @@ struct ContentView: View {
             .animation(.spring(response: 0.35, dampingFraction: 0.85), value: viewModel.isHighJitter)
             .animation(.spring(response: 0.35, dampingFraction: 0.85), value: viewModel.isNetworkAvailable)
         }
-        .environment(\.layoutDirection, viewModel.language.layoutDirection)
-        .preferredColorScheme(.dark)
         .sheet(isPresented: $showServerSheet) {
             ServerPickerSheet(viewModel: viewModel)
+                .environmentObject(settings)
         }
         .task {
             if !didInitialProbe {
@@ -108,5 +102,6 @@ struct ContentView: View {
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         ContentView()
+            .environmentObject(AppSettings())
     }
 }

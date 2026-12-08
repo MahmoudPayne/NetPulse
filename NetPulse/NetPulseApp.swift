@@ -4,7 +4,7 @@ import SwiftUI
 struct NetPulseApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }

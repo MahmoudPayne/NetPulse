@@ -17,11 +17,30 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.0</string>
+	<string>2.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>1</string>
+	<string>2</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>NetPulse uses the camera and flash only when you run the interactive Camera &amp; Flash hardware diagnostic test.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>NetPulse uses Face ID only when you run the interactive Biometrics hardware verification test.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>NetPulse scans your local Wi-Fi network via TCP and Bonjour to detect connected devices and measure router latency.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>NetPulse uses the microphone only to display live audio input levels during the Microphone hardware test.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>NetPulse uses the Barometer, Gyroscope, and Magnetometer sensors for the Water-Seal pressure test and Gyro/Compass diagnostics.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_http._tcp</string>
+		<string>_airplay._tcp</string>
+		<string>_companion-link._tcp</string>
+		<string>_ipp._tcp</string>
+		<string>_smb._tcp</string>
+		<string>_ssh._tcp</string>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

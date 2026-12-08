@@ -1,11 +1,12 @@
 import SwiftUI
 
 struct ServerPickerSheet: View {
+    @EnvironmentObject var settings: AppSettings
     @ObservedObject var viewModel: DashboardViewModel
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        let strings = viewModel.strings
+        let strings = settings.strings
 
         NavigationStack {
             ZStack {
@@ -18,7 +19,6 @@ struct ServerPickerSheet: View {
 
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
-                        // Ping Protocol Selector (TCP vs HTTP)
                         GlassCard(accent: NeonTheme.cyan, cornerRadius: 20, padding: 14) {
                             VStack(alignment: .leading, spacing: 10) {
                                 Text(strings.protocolLabel)
@@ -45,7 +45,6 @@ struct ServerPickerSheet: View {
                             }
                         }
 
-                        // Real Server Presets
                         VStack(spacing: 10) {
                             ForEach(ServerNode.presets) { server in
                                 let isSelected = server.id == viewModel.selectedServer.id
@@ -63,10 +62,10 @@ struct ServerPickerSheet: View {
                                                 .font(.title2)
 
                                             VStack(alignment: .leading, spacing: 3) {
-                                                Text(server.localizedName(for: viewModel.language))
+                                                Text(server.localizedName(for: settings.language))
                                                     .font(.subheadline.weight(.bold))
                                                     .foregroundColor(.white)
-                                                Text(server.localizedSubtitle(for: viewModel.language))
+                                                Text(server.localizedSubtitle(for: settings.language))
                                                     .font(.caption)
                                                     .foregroundColor(.white.opacity(0.65))
                                             }
@@ -111,7 +110,7 @@ struct ServerPickerSheet: View {
                 }
             }
         }
-        .environment(\.layoutDirection, viewModel.language.layoutDirection)
+        .environment(\.layoutDirection, settings.language.layoutDirection)
         .preferredColorScheme(.dark)
     }
 }
